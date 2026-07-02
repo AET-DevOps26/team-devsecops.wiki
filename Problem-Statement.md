@@ -22,4 +22,4 @@
 4. As an inexperienced cooker, I want to be able to ask for AI help during my cooking, if I get stuck with the recipe, so that I can successfully finish my meal.
 
 > Initial Sketch of the desired application
-<img width="1642" height="785" alt="initialSketch" src="https://github.com/user-attachments/assets/68071e09-63c4-4077-b608-0b7082b83e8d" />
+<img width="812" height="392" alt="initialSketch" src="https://github.com/user-attachments/assets/68071e09-63c4-4077-b608-0b7082b83e8d" />
